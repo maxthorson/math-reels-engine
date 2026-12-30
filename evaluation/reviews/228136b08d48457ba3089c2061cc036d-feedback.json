@@ -1,0 +1,13 @@
+{
+  "editorial_status": "changes_requested",
+  "followup": "Which aspect still needs improvement, with an optional line or timestamp?",
+  "human_approved": false,
+  "job_id": "228136b08d48457ba3089c2061cc036d",
+  "question": "After watching the revised28-second reel with sound, how does the voice flow now?",
+  "rubric_scores": null,
+  "target_manifest_sha256": "2b7f74695d425445680f4eafc87c5b19808b7c81da4bef7c1ebb06bd51fc41ef",
+  "user_feedback": "Improved, but needs changes",
+  "video_sha256": "6333cd9bb02e0c918abd58138b3f2ea68caddc17ad713007213cfacd6026769d",
+  "followup_feedback": "The voice flow is much better now, the main thing that needs to be improved is the pacing, its going a litle fast on the pacing, and you have the leniency to be a little slower. Also, i notcied that the model put out an equation that said x times x times 1, which is not how you would ever see that written, so those mistakes need to be caught. lastly, every step of the process needs to be explained here, you have to specify that youre taking the derivative, the main goal of these videos i want to pursue is that people understand why you do things, like why does the derivative of an equation find its slope and whatnot, these videos are supposed to teach to people who undertsand better when they know why something does something, and cant nessecraily form a linear connection between, in order to do this, do this.",
+  "duration_decision": "lets keep it60seconds with all the info we need"
+}

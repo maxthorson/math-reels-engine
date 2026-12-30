@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-04",
+  "purpose": "Ordinary derivative focus development checkpoint, not a release certificate",
+  "scope": "local video engine only",
+  "implementation_hash": "93ef412d8ba52a4eccee913632f4acf7a8cd39199d78c5bf048cf39580861e1e",
+  "tests": "162 passed; Ruff passed",
+  "native_output": "exports/ordinary-3ad2ca38-v1-draft",
+  "verification": "evaluation/runs/derivative-focus-2026-11-04-v1/ordinary-slope-verification.json",
+  "historical_runtime_reconstruction": "evaluation/runs/derivative-focus-2026-11-04-v1/source-before-derivative-focus.json",
+  "human_approval": false,
+  "unpassed": [
+    "power-rule teaching depth and final-chain qualification",
+    "sustained pressure stopping and remaining recovery qualification",
+    "frozen model selection,held-out,soak",
+    "exact human semantic/listening/crop review"
+  ],
+  "excludes": "weights,environments,vendor binaries,caches,databases and bulk private job history"
+}

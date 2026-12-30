@@ -1,0 +1,74 @@
+[
+  {
+    "id": "held.alg.01",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=4x squared minus x plus 3 at x=-1. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.alg.02",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=x cubed plus 2x squared minus 1 at x=-2. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.alg.03",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY 3 times (x-2) plus x equals 4x minus 6. Algebra is the target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.alg.04",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY (x-2) squared equals x squared minus 4x plus 4. Algebra is the target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.alg.05",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=(2x-1) squared at x=3. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.alg.06",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY (x+3) times (x-1) equals x squared plus 2x minus 3. Algebra is the target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.01",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain why the derivative of 2x squared gives local slope at x=1. Assume basic algebra. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.02",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain why the derivative of x cubed plus x gives local slope at x=1. Assume basic algebra. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.03",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the derivative rule for f(x)=x cubed minus 2x and its slope at x=-1. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.04",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the secant slope of f(x)=x squared plus 2x between x=-2 and x=1. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.05",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the limit of f(x)=x squared minus 2x plus 5 as x approaches 3, and why substitution works. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "held.calc.06",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the derivative rule for f(x)=2x cubed plus x squared minus 4 and its slope at x=1. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  }
+]

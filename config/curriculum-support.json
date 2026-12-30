@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "initial_generation_modes": ["evaluation", "identity", "secant", "derivative", "polynomial_limit", "difference_quotient"],
+  "generation_bounds": {"function_variables": ["x"], "domain": "real", "example_inputs": "integers from -5 to 5", "ast_degree_max": 16, "ast_nodes_max": 128, "language": "en-US"},
+  "definition_scope": "Specific polynomial at a fixed rational/integer point; exact nonzero-increment identity and a separately checked polynomial-extension limit. No arbitrary-function theorem proof.",
+  "power_rule_reason_scope": "Equal-factor explanations currently cover one real monomial a*x^n with nonzero rational coefficient and n=2,3,4, assuming polynomial multiplication. Exact polynomial identities and the polynomial-extension limit are independently checked. Direct polynomial derivative calculation remains a separate route; unsupported explanation scope is reported without substituting a function.",
+  "curriculum_domains": [
+    {"id": "domain.arithmetic", "status": "partial_supported_vocabulary", "notes": "Exact rational arithmetic within typed polynomial expressions; no blanket coverage claim."},
+    {"id": "domain.algebra", "status": "partial_supported_vocabulary", "notes": "Polynomial evaluation and independently checked polynomial identities."},
+    {"id": "domain.functions", "status": "partial_supported_vocabulary", "notes": "One-variable polynomial graphs and exact points."},
+    {"id": "domain.calculus", "status": "partial_supported_vocabulary", "notes": "Secants, tangent intuition, polynomial derivatives, polynomial continuity limits and restricted first-principles examples."},
+    {"id": "domain.geometry", "status": "planned"},
+    {"id": "domain.trigonometry", "status": "planned"},
+    {"id": "domain.linear-algebra", "status": "planned"},
+    {"id": "domain.probability", "status": "planned"},
+    {"id": "domain.statistics", "status": "planned"},
+    {"id": "domain.discrete-math", "status": "planned"}
+  ],
+  "future_app": {"optional_placement": "metadata_only", "skip": "navigation_allowed_does_not_establish_mastery", "learner_runtime_implemented": false},
+  "review": "Proposed curriculum links and generated prose require human review. Passing a content pipeline is not evidence of student learning."
+}

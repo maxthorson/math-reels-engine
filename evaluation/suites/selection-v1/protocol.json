@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "created": "2026-11-02",
+  "status": "frozen_inputs_not_run",
+  "scope": "Development/held-out text-selection inputs, not production/learning evidence.",
+  "generator_sees": "prompt and case ID only, never gold",
+  "gold_authorship": "Developer AI-assisted explicit keys independently checked with SymPy. No production Qwen answers used; no human gold signoff claimed.",
+  "fixed_seeds": [
+    42,
+    4242
+  ],
+  "candidates": [
+    "config/profiles/local14.json",
+    "config/profiles/local30-instruct.json"
+  ],
+  "candidate_order_seed": 17,
+  "development_distribution": {
+    "algebra_functions": 8,
+    "calculus": 8,
+    "geometry": 4,
+    "probability_statistics": 4
+  },
+  "development_expected_supported": 16,
+  "heldout_expected_supported": 12,
+  "frozen_implementation": "Not selected; tune only on development. Held-out generation has not run.",
+  "human_review_pending": true
+}

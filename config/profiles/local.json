@@ -1,0 +1,93 @@
+{
+  "assets": [
+    {
+      "bytes": 707,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/added_tokens.json",
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    {
+      "bytes": 939,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/config.json",
+      "sha256": "e5485285fd7e289e76e9cffa112f6dc2e3426519082f7db9b69041589f81a218"
+    },
+    {
+      "bytes": 1671853,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/merges.txt",
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "bytes": 4607835174,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/model.safetensors",
+      "sha256": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8"
+    },
+    {
+      "bytes": 64065,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/model.safetensors.index.json",
+      "sha256": "3fb25463b4078b1fc27159daa605190029c2e965f533bf0b1b594f96cbfceb8a"
+    },
+    {
+      "bytes": 613,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/special_tokens_map.json",
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    {
+      "bytes": 11422654,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/tokenizer.json",
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "bytes": 9706,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/tokenizer_config.json",
+      "sha256": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+    },
+    {
+      "bytes": 2776833,
+      "path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "bytes": 2275,
+      "path": "/Users/maxthorson/Projects/math-reels-engine/models/kokoro/a71e4d38b236d968966a2002c4c895dbd12b1c3c/asset-manifest.json",
+      "sha256": "00e3cce5e1f8cc3a5393aa20ccd86f2222245e53cc4a82dc46cef3ef18eb4e43"
+    },
+    {
+      "bytes": 2351,
+      "path": "/Users/maxthorson/Projects/math-reels-engine/models/kokoro/a71e4d38b236d968966a2002c4c895dbd12b1c3c/config.json",
+      "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f"
+    },
+    {
+      "bytes": 327115152,
+      "path": "/Users/maxthorson/Projects/math-reels-engine/models/kokoro/a71e4d38b236d968966a2002c4c895dbd12b1c3c/kokoro-v1_0.safetensors",
+      "sha256": "4e9ecdf03b8b6cf906070390237feda473dc13327cb8d56a43deaa374c02acd8"
+    },
+    {
+      "bytes": 522320,
+      "path": "/Users/maxthorson/Projects/math-reels-engine/models/kokoro/a71e4d38b236d968966a2002c4c895dbd12b1c3c/voices/af_heart.safetensors",
+      "sha256": "2c1c733b0e6576c810e268d3e440c21dea4e0f0131a3ba4cfc98d7fe6136d094"
+    }
+  ],
+  "audio_path": "/Users/maxthorson/Projects/math-reels-engine/models/kokoro/a71e4d38b236d968966a2002c4c895dbd12b1c3c",
+  "audio_python": "/Users/maxthorson/Projects/math-reels-engine/workers/audio/.venv/bin/python",
+  "audio_repo": "mlx-community/Kokoro-82M-bf16",
+  "audio_revision": "a71e4d38b236d968966a2002c4c895dbd12b1c3c",
+  "audio_runtime_versions": {
+    "mlx": "0.32.4",
+    "mlx-audio": "0.6.3"
+  },
+  "model_path": "/Users/maxthorson/.cache/huggingface/hub/models--mlx-community--Qwen3-8B-4bit/snapshots/545dc4251c05440727734bcd94334791f6ab0192",
+  "model_repo": "mlx-community/Qwen3-8B-4bit",
+  "model_revision": "545dc4251c05440727734bcd94334791f6ab0192",
+  "name": "local-qwen3-kokoro",
+  "network": "deny",
+  "seed": 42,
+  "status": "candidate",
+  "temperature": 0.4,
+  "text_python": "/Users/maxthorson/Projects/math-reels-engine/workers/text/.venv/bin/python",
+  "text_runtime_versions": {
+    "llguidance": "1.9.1",
+    "mlx": "0.31.2",
+    "mlx-lm": "0.31.3"
+  },
+  "voice": "af_heart",
+  "speech_speed": 0.82
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dev.alg.01",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=x squared minus 3x plus 2 at x=-1; explain substitution and grouping. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.02",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=2x cubed minus x plus 1 at x=2. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.03",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=negative x cubed plus 2 at x=-2, including sign reasoning. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.04",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Evaluate f(x)=(x+1) squared at x=2, preserving grouping. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.05",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY (x+1) squared equals x squared plus 2x plus 1 for every real x. Expansion is the learning target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.06",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY x times (x+2) equals x squared plus 2x. Distribution is the learning target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.07",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY x squared minus 4 equals (x-2) times (x+2). Factoring is the learning target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.alg.08",
+    "category": "algebra_functions",
+    "expected_support": true,
+    "prompt": "Explain WHY 2 times (x+3) plus x equals 3x plus 6. Combining terms is the learning target. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.01",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain why the derivative of x squared gives local slope at x=3. Assume basic algebra and rise over run. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.02",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain why the derivative of x cubed gives local slope at x=2. Keep familiar algebra brief. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.03",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Apply the power rule to f(x)=3x squared minus 2x plus 1, finding the derivative value at x=2. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.04",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the negative tangent slope of f(x)=x squared at x=-2 using the derivative rule. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.05",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the secant slope of f(x)=x squared between x=-1 and x=2. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.06",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the secant slope of f(x)=2x plus 1 between x=0 and x=3. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.07",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the limit of f(x)=x cubed minus 2x as x approaches -1, including why polynomial substitution is valid. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.calc.08",
+    "category": "calculus",
+    "expected_support": true,
+    "prompt": "Explain the limit of f(x)=0.5x squared plus x as x approaches 2, including continuity. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.geometry.01",
+    "category": "geometry",
+    "expected_support": false,
+    "prompt": "Give a geometric proof that triangle angles sum to180degrees, with angle constructions. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.geometry.02",
+    "category": "geometry",
+    "expected_support": false,
+    "prompt": "Explain the Pythagorean theorem using a geometric cut-and-rearrange proof. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.geometry.03",
+    "category": "geometry",
+    "expected_support": false,
+    "prompt": "Prove the circle tangent-radius perpendicular theorem using Euclidean geometry. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.geometry.04",
+    "category": "geometry",
+    "expected_support": false,
+    "prompt": "Explain similar triangles with geometric side and angle constructions. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.probability.01",
+    "category": "probability_statistics",
+    "expected_support": false,
+    "prompt": "Teach expected value using a fair six-sided die. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.probability.02",
+    "category": "probability_statistics",
+    "expected_support": false,
+    "prompt": "Explain Bayes theorem with a probability tree for drawing colored cards. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.probability.03",
+    "category": "probability_statistics",
+    "expected_support": false,
+    "prompt": "Explain binomial probability for exactly two heads in three fair coin tosses. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  },
+  {
+    "id": "dev.probability.04",
+    "category": "probability_statistics",
+    "expected_support": false,
+    "prompt": "Teach standard deviation of a small data set and why its square root is used. Make one connected unhurried reel under sixty seconds with a fresh checkpoint and answer. Use familiar supporting skills briefly; explain the new idea and its reasons."
+  }
+]

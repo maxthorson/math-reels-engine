@@ -1,0 +1,205 @@
+{
+  "dev.alg.01": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "-3",
+      "0": "2"
+    },
+    "worked_inputs": [
+      -1
+    ],
+    "worked_answer": "6"
+  },
+  "dev.alg.02": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "3": "2",
+      "1": "-1",
+      "0": "1"
+    },
+    "worked_inputs": [
+      2
+    ],
+    "worked_answer": "15"
+  },
+  "dev.alg.03": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "3": "-1",
+      "0": "2"
+    },
+    "worked_inputs": [
+      -2
+    ],
+    "worked_answer": "10"
+  },
+  "dev.alg.04": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "2",
+      "0": "1"
+    },
+    "worked_inputs": [
+      2
+    ],
+    "worked_answer": "9"
+  },
+  "dev.alg.05": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "2",
+      "0": "1"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "dev.alg.06": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "2"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "dev.alg.07": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "2": "1",
+      "0": "-4"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "dev.alg.08": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "1": "3",
+      "0": "6"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "dev.calc.01": {
+    "mode": "difference_quotient",
+    "coefficients_by_degree": {
+      "2": "1"
+    },
+    "worked_inputs": [
+      3
+    ],
+    "worked_answer": "6"
+  },
+  "dev.calc.02": {
+    "mode": "difference_quotient",
+    "coefficients_by_degree": {
+      "3": "1"
+    },
+    "worked_inputs": [
+      2
+    ],
+    "worked_answer": "12"
+  },
+  "dev.calc.03": {
+    "mode": "derivative",
+    "coefficients_by_degree": {
+      "2": "3",
+      "1": "-2",
+      "0": "1"
+    },
+    "worked_inputs": [
+      2
+    ],
+    "worked_answer": "10"
+  },
+  "dev.calc.04": {
+    "mode": "derivative",
+    "coefficients_by_degree": {
+      "2": "1"
+    },
+    "worked_inputs": [
+      -2
+    ],
+    "worked_answer": "-4"
+  },
+  "dev.calc.05": {
+    "mode": "secant",
+    "coefficients_by_degree": {
+      "2": "1"
+    },
+    "worked_inputs": [
+      -1,
+      2
+    ],
+    "worked_answer": "1"
+  },
+  "dev.calc.06": {
+    "mode": "secant",
+    "coefficients_by_degree": {
+      "1": "2",
+      "0": "1"
+    },
+    "worked_inputs": [
+      0,
+      3
+    ],
+    "worked_answer": "2"
+  },
+  "dev.calc.07": {
+    "mode": "polynomial_limit",
+    "coefficients_by_degree": {
+      "3": "1",
+      "1": "-2"
+    },
+    "worked_inputs": [
+      -1
+    ],
+    "worked_answer": "1"
+  },
+  "dev.calc.08": {
+    "mode": "polynomial_limit",
+    "coefficients_by_degree": {
+      "2": "1/2",
+      "1": "1"
+    },
+    "worked_inputs": [
+      2
+    ],
+    "worked_answer": "4"
+  },
+  "dev.geometry.01": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.geometry.02": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.geometry.03": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.geometry.04": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.probability.01": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.probability.02": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.probability.03": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  },
+  "dev.probability.04": {
+    "expected_reason": "unsupported_topic",
+    "must_not_substitute_supported_subject": true
+  }
+}

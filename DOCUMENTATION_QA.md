@@ -1,0 +1,48 @@
+# Package QA and evidence boundary
+
+Current checkpoint, 2026-11-04: **162 tests and Ruff pass**. Ordinary derivative prompts now use a separate local-meaning focus while preserving the requested operation/function/points. Exact fresh draft:`exports/ordinary-3ad2ca38-v1-draft`,48.6 seconds/four calls/no creator override, independent gold/math/media/layout and13-stage replay passed. Current archives:`math-reels-engine-derivative-focus-2026-11-04.zip` and `math-reels-review-3ad2ca38-2026-11-04.zip`. Evidence/QA are under `evaluation/runs/derivative-focus-2026-11-04-v1`; WORK_STATUS owns exact limits/remaining work. No native worker is live. Older counts/results below remain historical; power-rule depth, pressure/model/soak qualification and human approval remain incomplete.
+
+
+The 2026-11-04 general clarity checkpoint has106tests/Ruff passed, storage migration3, preserved historical counters and selected actual native evidence. Current package link/fence/JSON/checksum/ZIP verification is recorded under `evaluation/runs/general-layout`. Read WORK_STATUS for exact media outcomes; older source/review evidence below remains historical. Human acceptance and selection/soak/host qualification are still separate unpassed gates.
+
+Historical2026-11-01archive QA follows. Its source/review archive report is evaluation/runs/story-revision/causal-package-qa.json. Historical archives remain unchanged.
+
+## Historical November1checks
+
+-46source tests and source Ruff passed after the current changes; eight typed schemas were exported. Fixture tests do not count as model/hardware evidence.
+- The causal review draft completed55.9seconds,124words,20timed events, two native speech chunks,28verified formal claims and1677decoded frames.14media checks plus measured layout pass. Final audio measures−16.15LUFS and−1.46dBTP. The preferred35–55second warning is recorded; the confirmed60-second maximum passes.
+-38representative exact social-export frames were inspected, covering height/step/rise, square expansion and both cross terms, factoring/nonzero division, tangent motion, persistent derivative/limit chains and checkpoint/answer. This does not substitute for a full human listening/teaching review. The actual MP4 was shown to the user.
+- Current review speech is unchanged prior local AI output, reused with a documented trusted-heading override. It is development review, not a fresh unedited automatic-generation acceptance trial. New authoring failures remain preserved and disclosed.
+- Exact13-stage replay reused the complete candidate without new generation. A metadata-only refresh reused12stages, kept the MP4 identical and retained both exports. A historical TTS accounting correction8→9 is explicitly recorded; no call/attempt reset. Current common budget covers all text/TTS adapter requests. All copied export hashes verified.
+- The older cubic narration-edit integration passed with unchanged exact math/upstream historical calls, preserved prior output, changed voice/video and hashed contact sheets. The returned28.3-second draft and historical static smoke remain separate evidence.
+- Package QA checks relative Markdown links, balanced fences, JSON parsing, schema/config inclusion, checksums and ZIP CRC/member content hashes. Actual counts and results are in the generated report. Source excludes weights, environments, vendor tools, caches and job history. The media ZIP preserves exact draft files.
+- Confirmed decision ownership C01–C16,20PRD requirements,16ADRs, paragraph-first/exact-anchor contracts, authoritative defaults, hard60seconds, deferred sound design, native predicted timing limits and hash-bound human approval were checked for consistency. Historical proposed protocols remain labeled separately.
+
+## Evidence limits
+
+The configured M5 Pro48GiB Mac has actual isolated local model/TTS/media execution. Models/runtimes are pinned and actually ran; model-card compatibility alone is not counted. The14Bprofile is provisional. Frozen selection, held-out/20-job soak, thermal/energy/system-pressure qualification, broad curriculum and learning gains remain unpassed.
+
+The user's earlier reviews requested changes; the55.9-second draft later received “Pacing and explanations work” feedback. No ratings, pronunciation judgment, current Instagram crop or exact-bundle approval are inferred. No public upload, account action, future app, SFX or paid/cloud generation occurred. The new CLI hash-reporting regression affects return metadata only; it does not change the frozen review video.
+
+Historical documentation0.1.0 had27Markdown files,41links, seven worked-example claims,20PRD mappings and10proposed ADRs. Those remain historical counts. INITIAL_CODEX_PROMPT is the original M0 handoff; CONTINUE_CODEX_PROMPT and WORK_STATUS own current continuation.
+
+## Current curriculum-stage revision — 2026-11-02
+
+C17 and ADR-021 record the explanation-depth policy.65 source tests and Ruff pass; eight schemas exported. These fixture checks remain separate from actual native generation. Current package counts, link/fence/JSON checks and included file checksums are generated in evaluation/runs/model-candidates/curriculum-package-qa.json. Final source/review ZIP CRC and all member bytes are verified in the separate curriculum-archive-receipt.json. Historical ZIPs remain unchanged.
+
+The final fresh C17job adb33a1838bd462da22b54bde64e3e79 completed33.833seconds/73words/11events/one native speech chunk/29verified claims/14media checks plus layout. Developer inspected29exact contact-sheet frames, including graph-visible rise/run/ratio and brief simplification. Exact13stage replay reused all files/counters; six local calls include speech; no creator override. All copied export hashes match. Below-preferred duration warning is retained; hard60seconds passes. Current teaching-plan metadata is included and hashed. Exact evidence is in curriculum-verification-summary.json and WORK_STATUS.
+
+The earlier automatic56.633-second run and its matching61-test source archive remain separate pre-C17evidence. All C17failed/cancelled attempts remain preserved, including the misleading nonlinear proportionality caught through developer transcript inspection. Partial prose guards do not constitute a complete semantic validator. The user’s positive feedback belongs to the older exact55.9-second draft; no approval transfers to this new video. No full human listening/teaching/current Instagram crop approval is inferred.
+
+
+## Active C18/C19 clarity correction
+
+The exact34-second C17draft was returned for changes: concrete coherent beginner explanations and non-overlapping visuals are required; its good voice flow is preserved. No full human approval was supplied. Current source adds a concrete story route, four independently verified finite up/rate evaluations, dedicated diagram regions, sequential replacement fades and co-visible text checks. Whole-paragraph revision failures remain recorded; the concrete route now writes connected story cells joined into one speech request.85tests and Ruff passed; eight schemas were exported. The actual synthetic native geometry v2passed592text-pair checks and developer frame inspection; this is a fixture, not AI end-to-end or human learning evidence. Fresh generation status belongs in WORK_STATUS. Historical archive/test/output evidence above does not approve or qualify the new revision.
+
+## Preserved 46-second derivative review — 2026-11-02
+
+The revised default14Bdraft is exports/clarity-9f209bc6-v2-draft, job9f209bc62c7a425eacc7ae246e06c5b6. It is46.233seconds/113spoken words/12timed actions/30verified formal claims, with14media checks and628co-visible text-pair checks across14snapshots passed.1387frames decode at30fps; final audio is−16.13LUFS/−1.42dBTP. One continuous speech request yielded two native model chunks at unchanged voice/speed0.82. Developer inspection covered27contact-sheet frames and the exact last frame, including the corrected final caption. Predicted word timing remains an alignment estimate, not independent forced alignment or human listening proof.
+
+The local AI authored the story on its first attempt in this job, with no creator override. A one-frame final-caption drop was caught after initial completion; v1was exported and preserved, then the trusted concat sentinel was corrected. Rebuild reused ingest/context/lesson/storyboard/validation and made one additional speech request, bringing persisted total calls to5. Its script is unchanged; its resynthesized waveform differs bytewise, so human review must use exactv2. All13stages subsequently replayed from verified caches with no new calls or changed bundle bytes. The archived 88-test source/lock hashes match that review provenance, and both preserved exports match their own manifests; current development source is newer.
+
+Exactv2MP4 SHA256:8300469089662921e5c5263f26284a90935fd5f9d5947dde10093864d18f17bb. Review target:c551eca24bdb20c7e18419b6f499fa29f5ce38eb5eb72922f6fcec8224147fa0. Full verification:evaluation/runs/clarity-layout/verification-summary-v2.json. Failed/cancelled development attempts remain in development-attempts.json and local raw history.88source tests and Ruff pass; eight schema snapshots remain current. This is one development success, not broad reliability, model-selection/soak qualification, a learning-gain claim or human approval. The exactv2video was presented for qualitative clarity/pacing/layout review. No app, SFX, posting or paid/cloud generation was added. Full human approval/current Instagram crop and frozen selection/soak/host-pressure/thermal/energy gates remain unpassed.

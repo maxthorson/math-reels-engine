@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-02",
+  "job_id": "adb33a1838bd462da22b54bde64e3e79",
+  "review_target_hash": "2d41c74ca74b75f44e634d8dc2fadeb219e040014a1139c512c8161dcf48f868",
+  "video_sha256": "3bf7838646489e15d175a8d15770e088b6ca629e88ae3b857ba7777cf8a41c93",
+  "clarity_feedback": "the clarity is not there, you are kind of just saying words with no real meaning and talking about math, you have to be a bit more juvenile in the explanation. however the flow of the voice model is good, but you need to be a bitmore coherent with the explanation, instead of just using math terms and manim terms in the explmanation",
+  "layout_feedback": "some elements are overlapping in the draft, you have a good amount of space to use on the screen, so use it, dont squish everything together.",
+  "voice_flow": "positive qualitative feedback",
+  "decision": "changes_requested",
+  "rubric_scores": null,
+  "watch_sound_muted_cover_crop_attestations": "not_supplied",
+  "human_approved": false,
+  "published": false
+}

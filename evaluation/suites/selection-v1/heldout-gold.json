@@ -1,0 +1,135 @@
+{
+  "held.alg.01": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "2": "4",
+      "1": "-1",
+      "0": "3"
+    },
+    "worked_inputs": [
+      -1
+    ],
+    "worked_answer": "8"
+  },
+  "held.alg.02": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "3": "1",
+      "2": "2",
+      "0": "-1"
+    },
+    "worked_inputs": [
+      -2
+    ],
+    "worked_answer": "-1"
+  },
+  "held.alg.03": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "1": "4",
+      "0": "-6"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "held.alg.04": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "-4",
+      "0": "4"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "held.alg.05": {
+    "mode": "evaluation",
+    "coefficients_by_degree": {
+      "2": "4",
+      "1": "-4",
+      "0": "1"
+    },
+    "worked_inputs": [
+      3
+    ],
+    "worked_answer": "25"
+  },
+  "held.alg.06": {
+    "mode": "identity",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "2",
+      "0": "-3"
+    },
+    "worked_inputs": null,
+    "worked_answer": null
+  },
+  "held.calc.01": {
+    "mode": "difference_quotient",
+    "coefficients_by_degree": {
+      "2": "2"
+    },
+    "worked_inputs": [
+      1
+    ],
+    "worked_answer": "4"
+  },
+  "held.calc.02": {
+    "mode": "difference_quotient",
+    "coefficients_by_degree": {
+      "3": "1",
+      "1": "1"
+    },
+    "worked_inputs": [
+      1
+    ],
+    "worked_answer": "4"
+  },
+  "held.calc.03": {
+    "mode": "derivative",
+    "coefficients_by_degree": {
+      "3": "1",
+      "1": "-2"
+    },
+    "worked_inputs": [
+      -1
+    ],
+    "worked_answer": "1"
+  },
+  "held.calc.04": {
+    "mode": "secant",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "2"
+    },
+    "worked_inputs": [
+      -2,
+      1
+    ],
+    "worked_answer": "1"
+  },
+  "held.calc.05": {
+    "mode": "polynomial_limit",
+    "coefficients_by_degree": {
+      "2": "1",
+      "1": "-2",
+      "0": "5"
+    },
+    "worked_inputs": [
+      3
+    ],
+    "worked_answer": "8"
+  },
+  "held.calc.06": {
+    "mode": "derivative",
+    "coefficients_by_degree": {
+      "3": "2",
+      "2": "1",
+      "0": "-4"
+    },
+    "worked_inputs": [
+      1
+    ],
+    "worked_answer": "8"
+  }
+}

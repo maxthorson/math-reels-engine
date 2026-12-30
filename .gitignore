@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+state/
+exports/
+models/
+vendor/
+workers/*/.venv/
+evaluation/runs/
+*.egg-info/
+.DS_Store

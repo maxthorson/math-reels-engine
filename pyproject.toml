@@ -1,0 +1,39 @@
+[project]
+name = "math-reels"
+version = "0.2.0"
+description = "Local, validated math micro-reel production engine"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pydantic>=2.12,<3", "sympy>=1.14,<2"]
+
+[project.scripts]
+reels = "math_reels.cli:main"
+
+[project.optional-dependencies]
+media = [
+    "manim==0.22.1",
+    "pillow>=11,<13",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/math_reels"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["hardware: requires the actual Mac and provisioned models", "media: requires media dependencies", "security: actual native isolation tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = [".cache", ".venv", "state", "exports", "models", "workers", "vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
