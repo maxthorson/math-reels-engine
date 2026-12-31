@@ -1,0 +1,266 @@
+{
+ "sound_effects": {
+  "ding_C5_marimba.wav": {
+   "title": "Marimba_hit_Outrigger_C4_loud_01.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -0.04 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 1.805,
+   "measured_hz": 523.1,
+   "note": "C5"
+  },
+  "ding_C5_harp.wav": {
+   "title": "KSHarp_C5_mf.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Harp/KSHarp_C5_mf.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled +0.11 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 1.987,
+   "measured_hz": 523.1,
+   "note": "C5"
+  },
+  "ding_E5_harp.wav": {
+   "title": "KSHarp_E5_mf.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Strings/Harp/KSHarp_E5_mf.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled +0.11 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 1.987,
+   "measured_hz": 659.4,
+   "note": "E5"
+  },
+  "ding_E5_marimba.wav": {
+   "title": "Marimba_hit_Outrigger_G4_loud_01.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -2.98 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 2.138,
+   "measured_hz": 659.2,
+   "note": "E5"
+  },
+  "ding_G5_marimba.wav": {
+   "title": "Marimba_hit_Outrigger_G4_loud_01.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled +0.02 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 1.798,
+   "measured_hz": 783.9,
+   "note": "G5"
+  },
+  "ding_G5_glock.wav": {
+   "title": "glock_medium_G4.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Glock/glock_medium_G4.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -0.08 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 2.612,
+   "measured_hz": 783.9,
+   "note": "G5"
+  },
+  "ding_C6_glock.wav": {
+   "title": "glock_medium_C5.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Glock/glock_medium_C5.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -0.12 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 2.819,
+   "measured_hz": 1046.6,
+   "note": "C6"
+  },
+  "payoff_G6_glock.wav": {
+   "title": "glock_medium_G5.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Glock/glock_medium_G5.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -0.12 semitones; trimmed, 60 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 2.618,
+   "measured_hz": 1567.9,
+   "note": "G6"
+  },
+  "payoff_C7_glock.wav": {
+   "title": "glock_medium_C6.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/Glock/glock_medium_C6.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -0.15 semitones; trimmed, 60 Hz high-pass, fades, peak -8 dBFS",
+   "duration_s": 2.22,
+   "measured_hz": 2093.1,
+   "note": "C7"
+  },
+  "payoff_run_up_glock.wav": {
+   "title": "glock_fx_up_pentatonic_med_02.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Miscellania%20Raw/Misc%202/glock_glisses/glock_fx_up_pentatonic_med_02.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; resampled -1.00 semitones; trimmed, 150 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 4.45
+  },
+  "whoosh_short_light.wav": {
+   "title": "Whoosh #1",
+   "author": "Kinoton",
+   "description": "Short whoosh made by swinging a bamboo stick. \nCan be used as a transition effect \nor in combination with incoming blades, clubs, bullets, arrows and fists.\n(Different versions available in <a href=\"https://freesound.org/people/Kinoton/packs/19970/\" rel=\"nofollow\">transitions pack</a>)\n\nRecorder: Mi",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/427823/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/427823.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 120 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 0.47
+  },
+  "whoosh_short_ruler.wav": {
+   "title": "Swoosh sound 2",
+   "author": "Masgame",
+   "description": "A swoosh sound made using a plastic ruler\r\nFor animations, games.. ect",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/347550/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/347550.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 150 Hz high-pass, fades, peak -8 dBFS",
+   "duration_s": 0.28
+  },
+  "whoosh_medium_cloth.wav": {
+   "title": "Fabric Flap.wav",
+   "author": "akennedybrewer",
+   "description": "cotton fabric swooshing through air",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/389170/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/389170.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 90 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 0.56
+  },
+  "whoosh_medium_carpet.wav": {
+   "title": "Whoosh",
+   "author": "Locky_bee",
+   "description": "This is a woosh sound that I made for a video. Created using a Zoom H4 and brushing my hand on carpet.",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/398608/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/398608.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 120 Hz high-pass, fades, peak -7 dBFS",
+   "duration_s": 0.62
+  },
+  "whoosh_long_soft.wav": {
+   "title": "Whoosh",
+   "author": "Locky_bee",
+   "description": "This is a woosh sound that I made for a video. Created using a Zoom H4 and brushing my hand on carpet.",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/398608/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/eval/398608.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; resampled -15.02 semitones; trimmed, 70 Hz high-pass, fades, peak -9 dBFS",
+   "duration_s": 1.286
+  },
+  "whoosh_long_branch.wav": {
+   "title": "SWITCH SWISH(FS).mp3",
+   "author": "tubbers",
+   "description": "This is a tree branch that I just swished through the air. I slowed it down, reversed one track and offset the two tracks. Recorded with my Yamaha Pocketrak and edited in Sony Vegas. Please comment on what you will use it for. Thanks. :^)",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/351416/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/351416.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 120 Hz high-pass, fades, peak -9 dBFS",
+   "duration_s": 1.1
+  },
+  "tick_wood.wav": {
+   "title": "hit - wooden 05.wav",
+   "author": "Anthousai",
+   "description": "A wooden sounding hit.\r\n\r\nRecorded with a Tascam DR-40.",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/406277/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/406277.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 100 Hz high-pass, fades, peak -9 dBFS",
+   "duration_s": 0.2
+  },
+  "tick_finger_desk.wav": {
+   "title": "Wood Pat 01",
+   "author": "chaosportal",
+   "description": "Patting a desk with a hand",
+   "license": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/s/137082/",
+   "downloaded_from": "https://huggingface.co/datasets/Fhrozen/FSD50k/blob/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/clips/dev/137082.wav",
+   "license_evidence": "Per-clip licence field in FSD50K metadata",
+   "edits": "mono; 48 kHz; trimmed, 80 Hz high-pass, fades, peak -9 dBFS",
+   "duration_s": 0.15
+  },
+  "thump_soft_low.wav": {
+   "title": "BDrumNewhit_v2_rr1_Sum.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/BDrumNewhit_v2_rr1_Sum.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; trimmed, 28 Hz high-pass, fades, peak -6 dBFS",
+   "duration_s": 0.9
+  },
+  "thump_soft_softest.wav": {
+   "title": "BDrumNewhit_v1_rr1_Sum.wav",
+   "author": "Versilian Studios / Sam Gossner (VSCO 2 Community Edition)",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/52ceb8232052f43e60090dbdccc6eff7d0252ac2/Percussion/BDrumNewhit_v1_rr1_Sum.wav",
+   "license_evidence": "Repository LICENSE file (CC0 1.0 Universal)",
+   "edits": "mono; 48 kHz; trimmed, 28 Hz high-pass, fades, peak -8 dBFS",
+   "duration_s": 0.9
+  }
+ },
+ "voices": {
+  "qwen3-tts-voicedesign": {
+   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "weights": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-bf16@7d3824abff87e49756bb0f83fb5411de75d160c4",
+   "license": "Apache-2.0",
+   "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+   "voice": "designed from a text description; no reference recording",
+   "seed": 1
+  },
+  "voxcpm2-designed": {
+   "model": "openbmb/VoxCPM2",
+   "weights": "mlx-community/VoxCPM2-bf16@a7fb80d9056983135a54ca3f71fcc5a637ccddf5",
+   "license": "Apache-2.0",
+   "url": "https://huggingface.co/openbmb/VoxCPM2",
+   "voice": "designed from a text description; later paragraphs reference its own synthetic first paragraph",
+   "take": 2
+  },
+  "kokoro-af_heart": {
+   "model": "hexgrad/Kokoro-82M",
+   "license": "Apache-2.0",
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+   "voice": "built-in af_heart, speed 0.95"
+  }
+ },
+ "skipped": {
+  "Breeze-TTS-2": "BreezeBlue Research and Non-Commercial License: self-hosted outputs are non-commercial only (https://huggingface.co/BreezeBlue/Breeze-TTS-2)",
+  "BigSoundBank": "CC0, but its robots.txt asks AI assistants not to fetch audio files"
+ }
+}
