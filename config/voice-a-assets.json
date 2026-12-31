@@ -1,0 +1,203 @@
+{
+  "bundle": "1",
+  "voice": "voice-a-round2",
+  "tts_repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+  "tts_revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+  "aligner_repo": "mlx-community/whisper-large-v3-turbo",
+  "aligner_revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+  "tokenizer_repo": "openai/whisper-large-v3",
+  "tokenizer_revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+  "reference_transcript": "Two to the fourth is sixteen. Now nudge that two, by just one hundredth. The answer moves about thirty-two times as far. Thirty-two! So where does that come from? Two to the fourth is really just four twos, multiplied together. Nudge one of them, and the other three stay exactly as they were. Two times two times two is eight. So that one small nudge counts eight times.",
+  "files": [
+    {
+      "path": "tts/README.md",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "README.md",
+      "sha256": "cf921813a02b37002f73b636991a52d9385bb4a81a9ff2dc61a178d1f6e27587",
+      "bytes": 1026
+    },
+    {
+      "path": "tts/config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "config.json",
+      "sha256": "39ffdadc03c1a7c7f8116ee8830d6a577ac87039edcbd88759b4fcc4db272070",
+      "bytes": 5317
+    },
+    {
+      "path": "tts/generation_config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "generation_config.json",
+      "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+      "bytes": 245
+    },
+    {
+      "path": "tts/merges.txt",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "bytes": 1671839
+    },
+    {
+      "path": "tts/model.safetensors",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "model.safetensors",
+      "sha256": "81fb76175ff74e69be25fef2cc3e54f016df3034f1514c8e1c89da06a3510cff",
+      "bytes": 3857414009
+    },
+    {
+      "path": "tts/model.safetensors.index.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "model.safetensors.index.json",
+      "sha256": "f5bb337c2f77c5046024c7342ed8d6ade28fdfbab862baf9f13269743b920005",
+      "bytes": 38742
+    },
+    {
+      "path": "tts/preprocessor_config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "preprocessor_config.json",
+      "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+      "bytes": 127
+    },
+    {
+      "path": "tts/tokenizer_config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "tokenizer_config.json",
+      "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+      "bytes": 7344
+    },
+    {
+      "path": "tts/vocab.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "bytes": 2776833
+    },
+    {
+      "path": "tts/speech_tokenizer/config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "speech_tokenizer/config.json",
+      "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+      "bytes": 2336
+    },
+    {
+      "path": "tts/speech_tokenizer/configuration.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "speech_tokenizer/configuration.json",
+      "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+      "bytes": 76
+    },
+    {
+      "path": "tts/speech_tokenizer/preprocessor_config.json",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "speech_tokenizer/preprocessor_config.json",
+      "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+      "bytes": 234
+    },
+    {
+      "path": "tts/speech_tokenizer/model.safetensors",
+      "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+      "revision": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+      "source": "speech_tokenizer/model.safetensors",
+      "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+      "bytes": 682293092
+    },
+    {
+      "path": "aligner/config.json",
+      "repo": "mlx-community/whisper-large-v3-turbo",
+      "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+      "source": "config.json",
+      "sha256": "b34fc29e4e11e0a25e812775dd67f4dd16fc2c8eb43d28ae25ff7d660ecb6379",
+      "bytes": 268
+    },
+    {
+      "path": "aligner/weights.safetensors",
+      "repo": "mlx-community/whisper-large-v3-turbo",
+      "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+      "source": "weights.safetensors",
+      "sha256": "951ed3fc1203e6a62467abb2144a96ce7eafca8fa77e3704fdb8635ff3e7f8a6",
+      "bytes": 1613977612
+    },
+    {
+      "path": "aligner/added_tokens.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "added_tokens.json",
+      "sha256": "3c51f66c4c21f9e126970078f11ae77a78c74aee8df606ee9daba86e467108e0",
+      "bytes": 34648
+    },
+    {
+      "path": "aligner/merges.txt",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "merges.txt",
+      "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+      "bytes": 493869
+    },
+    {
+      "path": "aligner/normalizer.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "normalizer.json",
+      "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+      "bytes": 52666
+    },
+    {
+      "path": "aligner/preprocessor_config.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "preprocessor_config.json",
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "bytes": 340
+    },
+    {
+      "path": "aligner/special_tokens_map.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "special_tokens_map.json",
+      "sha256": "1c70773c078cb2ca96e0fcff113102f1d3e2b1504272c3bb63b035d4a6700d87",
+      "bytes": 2072
+    },
+    {
+      "path": "aligner/tokenizer.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "tokenizer.json",
+      "sha256": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca",
+      "bytes": 2480617
+    },
+    {
+      "path": "aligner/tokenizer_config.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "tokenizer_config.json",
+      "sha256": "844b642c73a91359722f47b35705f7174686df33d252695d8572cf9ac03a6389",
+      "bytes": 282843
+    },
+    {
+      "path": "aligner/vocab.json",
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "source": "vocab.json",
+      "sha256": "e2aa043ef015641d363d8288e7c241c85e36a5c761fb303598e0710233344387",
+      "bytes": 1036558
+    },
+    {
+      "path": "reference/reference.wav",
+      "origin": "First 25.5 s of the voice A take chosen on 2026-12-31, made by Qwen3-TTS VoiceDesign from a written description; not a real person",
+      "sha256": "0b494876d58cc022f9ae28f38ff75c575f8ca1a0da0ef0362f04bfbd02be13b7",
+      "bytes": 3673484
+    }
+  ]
+}
