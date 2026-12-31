@@ -34,3 +34,21 @@ def test_large_input_reaches_a_slow_starting_child_after_supervisor_poll(tmp_pat
         "hash": hashlib.sha256(payload).hexdigest(),
     }
 
+
+
+def test_worker_leaves_no_compiled_python_in_the_attempt(tmp_path, monkeypatch):
+    import math_reels.isolation as module
+
+    real_popen = subprocess.Popen
+    monkeypatch.setattr(module.subprocess, "Popen", lambda argv, **kw: real_popen(argv[3:], **kw))
+    monkeypatch.setattr(module.platform, "system", lambda: "Darwin")
+    monkeypatch.setattr(module.shutil, "which", lambda name: "/usr/bin/sandbox-exec")
+    monkeypatch.setattr(NativeIsolation, "available", lambda self: True)
+    attempt = tmp_path / "attempt"
+    attempt.mkdir()
+    (attempt / "attempt_module.py").write_text("VALUE = 4\n")
+    code = "import sys; sys.path.insert(0, '.'); import attempt_module, sympy; print(attempt_module.VALUE)"
+    result = NativeIsolation(tmp_path / "state").run([sys.executable, "-c", code], attempt)
+    assert result["returncode"] == 0, result["stderr"]
+    assert result["stdout"].strip() == "4"
+    assert list(attempt.rglob("*.pyc")) == []

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — stop storing compiled Python per worker, 2026-12-31
+
+- Isolated workers no longer write compiled Python files. Previously each one, including every single math check, kept its own copy (about 20 MB per check) inside the job folder. Workers read the installed environment's existing compiled files instead.
+- `isolation.py` is part of the render, assembly and QC cache keys and of the isolation identity. Re-run `./run.sh isolation verify` once; resuming an older job redoes those stages. Existing exports are unaffected.
+
 ## Unreleased — public repository and example videos, 2026-12-30
 
 - Add three automated-check-passing draft videos under `examples/` with refresh instructions. Final human approval remains pending; engine behavior is unchanged.
