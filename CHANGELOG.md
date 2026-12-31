@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — security package updates, 2026-12-31
+
+- Update Pillow 12.3.0 to 13.0.0 (the media extra now allows Pillow 13) and soupsieve 3.0.4 to 4.1.6, both of which had published advisories. Engine behavior is unchanged. On Linux, 194 tests pass and Ruff passes; the same 5 tests fail before and after because the Mac fonts they use aren't on that machine. Not yet re-run on the Mac.
+
 ## Unreleased — public repository and example videos, 2026-12-30
 
 - Add three automated-check-passing draft videos under `examples/` with refresh instructions. Final human approval remains pending; engine behavior is unchanged.

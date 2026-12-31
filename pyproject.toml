@@ -11,7 +11,7 @@ reels = "math_reels.cli:main"
 [project.optional-dependencies]
 media = [
     "manim==0.22.1",
-    "pillow>=11,<13",
+    "pillow>=13,<14",
 ]
 
 [dependency-groups]
