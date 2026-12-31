@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased — voice A narration, 2026-12-31
+
+- The default profile is now `local14-voice-a.json`: Qwen3-TTS with one pinned computer-made reference voice, in its own worker environment. `local14.json` keeps Kokoro. Profiles without `speech_backend` are Kokoro profiles.
+- A local Whisper pass checks every spoken word and supplies word times. Missing, extra, repeated or changed words reject the take; up to three fixed seeds are tried and rejected takes are kept.
+- Asset checks now cover `.wav` files. The manifest and provenance record the backend, alignment method, word check, take, seed and reference origin. Public schemas are unchanged.
+
+## Unreleased — stop storing compiled Python per worker, 2026-12-31
+
+- Isolated workers no longer write compiled Python files. Previously each one, including every single math check, kept its own copy (about 20 MB per check) inside the job folder. Workers read the installed environment's existing compiled files instead.
+- `isolation.py` is part of the render, assembly and QC cache keys and of the isolation identity. Re-run `./run.sh isolation verify` once; resuming an older job redoes those stages. Existing exports are unaffected.
+
 ## Unreleased — public repository and example videos, 2026-12-30
 
 - Add three automated-check-passing draft videos under `examples/` with refresh instructions. Final human approval remains pending; engine behavior is unchanged.

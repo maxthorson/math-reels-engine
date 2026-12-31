@@ -14,7 +14,7 @@ from .errors import ReelError
 from .intent import INTENT_SYSTEM, MathIntent, compile_intent
 from .io import digest, file_hash, read_json, write_json
 from .isolation import NativeIsolation
-from .local_models import llm_request, load_profile, speech_request, verify_profile
+from .local_models import llm_request, load_profile, speech_request, speech_worker, verify_profile
 from .planning import (
     bind_storyboard,
     check_checkpoint,
@@ -172,7 +172,7 @@ class VideoRunner:
                 "quotient_steps.py",
                 "power_rule.py",
             ],
-            "speech": ["media.py", "local_models.py", "narrative_timing.py"],
+            "speech": ["media.py", "local_models.py", "narrative_timing.py", "word_alignment.py"],
             "timing": ["media.py", "narrative_timing.py"],
             "compile": ["planning.py", "symbolic.py", "visual_math.py", "quotient_steps.py", "narrative.py", "narrative_language.py", "power_rule.py"],
             "preview": [
@@ -207,7 +207,7 @@ class VideoRunner:
             "lesson": "text/generate.py",
             "context": "text/generate.py",
             "storyboard": "text/generate.py",
-            "speech": "audio/synthesize.py",
+            "speech": f"{speech_worker(self.profile)}/synthesize.py",
         }
         from .local_models import ROOT
 
@@ -463,7 +463,13 @@ class VideoRunner:
             segments = media.speech_segments(storyboard, work, lesson)
             return {
                 "requested": segments,
-                "speech": speech_request(self.profile, segments, work, self.isolation),
+                "speech": speech_request(
+                    self.profile,
+                    segments,
+                    work,
+                    self.isolation,
+                    reserve=lambda: self.store.reserve_call(self.job_id),
+                ),
             }
 
         audio = self.stage("speech", speech)
@@ -586,6 +592,14 @@ class VideoRunner:
                     ]
                 },
                 "speech_speed": self.profile.get("speech_speed", 0.82),
+                "speech": {
+                    "backend": audio["speech"]["backend"],
+                    "alignment": timeline["alignment"],
+                    "word_check": audio["speech"].get("word_check", "not_available"),
+                    "take": audio["speech"].get("take", 1),
+                    "seed": audio["speech"].get("seed"),
+                    "rejected_takes": audio["speech"].get("rejected_takes", []),
+                },
                 "duration_s": timeline["duration_s"],
                 "math_passed": True,
                 "media_qc_passed": True,

@@ -377,3 +377,17 @@ Unsupported functions/degrees and explicit detailed-algebra targets stop clearly
 **ADR-034 follow-through,2026-11-07:** Three real default14B jobs exhausted their original writing attempts before audio/video. Short per-cell character caps caused fragments and were removed. Power-rule writing now echoes each compact compiler-owned fact object and word target immediately before its own spoken clause, rather than letting text-only decoding lose its place in the longer factor sequence. Validate those echoed values exactly; they cannot alter proofs or actions. One required domain reminder remains a bounded choice, and all speech joins into the same continuous request. The actual complete pinned14B token-mask probe passes829sample tokens; corrected prompt counting gives1717tokens.182core tests/Ruff pass, including immutable-fact/guidance tampering and combined length/meaning feedback. This does not certify a successful AI story or video; current native outcome belongs in WORK_STATUS.
 
 **ADR-034 follow-through, 2026-12-12:** A cue may state only the fact its own cell must speak. Cues that also asked for the height comparison or average rate owned by neighbouring cells made real cube and fourth-power drafts run long or omit the extra-term reason. Third and fourth highlights use distinct compiler-owned continuation lines. Proofs, actions, guards and limits are unchanged. Evidence: `evaluation/runs/power-x4-2026-12-12-v2`.
+
+## ADR-035 — Narrate with voice A and check it by listening
+
+**Status:** Adopted, 2026-12-31, after the user chose voice A from recorded samples (C20). Exact-export human approval remains pending.
+
+Kokoro `af_heart` did not sound human enough. Voice A was designed with Qwen3-TTS VoiceDesign from a written description, so no real person was recorded or cloned. Re-running a description gives a different speaker each time, so the engine uses the Qwen3-TTS Base model with one fixed reference: the first 25.5 seconds of the chosen take. A longer reference leaked a stray word into every trial; this one did not.
+
+Fifteen trial takes over new scripts scored 0.879–0.901 speaker similarity to the chosen take, whose own windows score 0.899 against each other. This measures speaker likeness, not naturalness.
+
+The model returns no word timings and can drop or add words. A pinned local Whisper model therefore listens to each take, in the same network-denied worker. The core process compares the words, rejects any real difference and maps the heard times to source characters. Take limits and seeds are fixed by code. The model cannot excuse its own mismatch.
+
+**Consequences:** speech takes about 40 seconds instead of a few, needs 5.7 GB of disk and a second worker environment, and has no speed control. The reference recording stays outside the public repository and is hash-pinned, so it needs its own backup. Whisper can mishear, which costs a retry, and could in principle hear the expected word where the voice slurred it, so listening remains a gate.
+
+**Evidence:** `tests/test_voice_backend.py`, and the native run recorded in WORK_STATUS.

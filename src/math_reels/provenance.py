@@ -7,8 +7,9 @@ from .io import file_hash
 
 
 def capture(profile):
-    from .local_models import ROOT
-    files = [*sorted((ROOT / "src/math_reels").glob("*.py")), ROOT / "workers/text/generate.py", ROOT / "workers/audio/synthesize.py", ROOT / "uv.lock", ROOT / "workers/text/uv.lock", ROOT / "workers/audio/uv.lock", ROOT / "vendor/tinytex/tlpkg/texlive.tlpdb"]
+    from .local_models import ROOT, speech_alignment, speech_worker
+    worker = speech_worker(profile)
+    files = [*sorted((ROOT / "src/math_reels").glob("*.py")), ROOT / "workers/text/generate.py", ROOT / f"workers/{worker}/synthesize.py", ROOT / "uv.lock", ROOT / "workers/text/uv.lock", ROOT / f"workers/{worker}/uv.lock", ROOT / "vendor/tinytex/tlpkg/texlive.tlpdb"]
     files.append(ROOT / "config/curriculum-support.json")
     source = {str(p.relative_to(ROOT)): file_hash(p) for p in files if p.is_file()}
     fonts = [Path("/System/Library/Fonts/Avenir Next.ttc"), Path("/System/Library/Fonts/Supplemental/Arial.ttf")]
@@ -16,7 +17,19 @@ def capture(profile):
     for name, argv in {"ffmpeg": ["/opt/homebrew/bin/ffmpeg", "-version"], "ffprobe": ["/opt/homebrew/bin/ffprobe", "-version"], "latex": [str(ROOT / "vendor/tinytex/bin/universal-darwin/latex"), "--version"], "dvisvgm": [str(ROOT / "vendor/tinytex/bin/universal-darwin/dvisvgm"), "--version"]}.items():
         result = subprocess.run(argv, capture_output=True, text=True, timeout=10, check=True)
         tools[name] = {"version": result.stdout.splitlines()[0], "executable_sha256": file_hash(Path(argv[0]))}
-    return {"speech_settings":{"speed":profile.get("speech_speed",0.82),"alignment":"kokoro_predicted_phoneme_durations"},"python": platform.python_version(), "architecture": platform.machine(), "macos": platform.mac_ver()[0], "os_build": platform.version(), "core_packages": {name: importlib.metadata.version(name) for name in ["pydantic", "sympy", "manim", "pillow", "numpy", "scipy", "av"]}, "text_runtime": profile["text_runtime_versions"], "audio_runtime": profile["audio_runtime_versions"], "sources_and_locks": source, "tools": tools, "fonts": [{"name": p.name, "sha256": file_hash(p)} for p in fonts], "assets": [{"name": str(Path(a["path"]).relative_to(Path(profile["model_path"]) if Path(a["path"]).is_relative_to(Path(profile["model_path"])) else Path(profile["audio_path"]))), "sha256": a["sha256"], "bytes": a["bytes"]} for a in profile["assets"]], "rights_notes": [{"asset": "Qwen3 model", "source": "https://huggingface.co/" + profile["model_repo"], "card_license": "apache-2.0"}, {"asset": "Kokoro model and preset af_heart", "source": "https://huggingface.co/" + profile["audio_repo"], "card_license": "apache-2.0", "note": "Preset voice; no user voice cloning"}, {"asset": "system fonts", "note": "Used through installed macOS fonts; font binaries are not included in media exports"}, {"asset": "lesson and visuals", "note": "Locally generated original draft; human semantic and rights review pending"}], "reproducibility": "Pinned inputs and implementation support replay; MLX/native rendering are not promised byte-identical across OS/library changes"}
+    return {"speech_settings":{"speed":profile.get("speech_speed",0.82),"backend":profile.get("speech_backend","kokoro"),"voice":profile["voice"],"alignment":speech_alignment(profile)},"python": platform.python_version(), "architecture": platform.machine(), "macos": platform.mac_ver()[0], "os_build": platform.version(), "core_packages": {name: importlib.metadata.version(name) for name in ["pydantic", "sympy", "manim", "pillow", "numpy", "scipy", "av"]}, "text_runtime": profile["text_runtime_versions"], "audio_runtime": profile["audio_runtime_versions"], "sources_and_locks": source, "tools": tools, "fonts": [{"name": p.name, "sha256": file_hash(p)} for p in fonts], "assets": [{"name": str(Path(a["path"]).relative_to(Path(profile["model_path"]) if Path(a["path"]).is_relative_to(Path(profile["model_path"])) else Path(profile["audio_path"]))), "sha256": a["sha256"], "bytes": a["bytes"]} for a in profile["assets"]], "rights_notes": [{"asset": "Qwen3 model", "source": "https://huggingface.co/" + profile["model_repo"], "card_license": "apache-2.0"}, *voice_rights(profile), {"asset": "system fonts", "note": "Used through installed macOS fonts; font binaries are not included in media exports"}, {"asset": "lesson and visuals", "note": "Locally generated original draft; human semantic and rights review pending"}], "reproducibility": "Pinned inputs and implementation support replay; MLX/native rendering are not promised byte-identical across OS/library changes"}
+
+
+def voice_rights(profile):
+    from .local_models import speech_worker
+    source = "https://huggingface.co/" + profile["audio_repo"]
+    if speech_worker(profile) == "audio":
+        return [{"asset": "Kokoro model and preset af_heart", "source": source, "card_license": "apache-2.0", "note": "Preset voice; no user voice cloning"}]
+    return [
+        {"asset": "Qwen3-TTS Base model", "source": source, "card_license": "apache-2.0"},
+        {"asset": "Voice A reference recording", "note": "Computer-generated by Qwen3-TTS VoiceDesign from a written description; not a recording or clone of a real person"},
+        {"asset": "Whisper large-v3-turbo word check and timing", "source": "https://huggingface.co/" + profile["aligner_repo"], "note": "Runs locally; its transcript is a check, not proof of natural pronunciation"},
+    ]
 
 
 def describe_visuals(lesson, storyboard, timeline):

@@ -35,6 +35,7 @@ When changing a decision, update this ledger, the relevant ADR, affected contrac
 | C17 | C | Explain the new curricular concepts and their reasons at the expected entry stage. Use familiar supporting algebra and simplification briefly; do not explain every operation in depth. Infer reasonable prerequisite knowledge, without claiming measured student mastery. This clarifies C14's explanation depth. | User clarification, 2026-11-02: explain what the curriculum is teaching; simplification need not be explained in depth; consider what a student would know upon reaching the topic |
 | C18 | C | Use a more beginner-friendly, concrete and coherent explanation. Show what the quantities mean and why the steps connect before naming technical terms. Preserve the good voice flow. | User review of exact34-second draft adb33a18,2026-11-02: clarity is missing; narration is words/math/Manim terms without meaning; voice flow is good |
 | C19 | C | Prevent overlapping elements and use the available screen space instead of squeezing graph, labels and equations together. | Same exact-draft review,2026-11-02: overlapping elements and unused space |
+| C20 | C | Narration must sound human and natural, and a bit more professional. Of the recorded samples, use voice A. | User sample reviews, 2026-12-31: “make sure the voice is human”; “they need to be a bit more professional”; “voice a is a lot better” |
 
 The current explanation-depth policy is [TEACHING_POLICY.md](TEACHING_POLICY.md). Detailed algebra is appropriate when it is the lesson target or explicitly requested, rather than required in every calculus reel.
 
@@ -51,7 +52,7 @@ P01–P07, P09 and the measured native-boundary approach in P10 have been adopte
 | P01 | P | Python CLI first, versioned JSON contracts, SQLite job index, local artifact files. | A validated workflow needs a review UI |
 | P02 | P | MLX/MLX-LM for text; benchmark verified Qwen candidates before selecting a production model. | Evidence favors another local runtime/model |
 | P03 | P | AI emits constrained scene JSON; trusted compiler emits Manim Community scenes. No arbitrary model Python. | Template coverage demonstrably blocks important pedagogy |
-| P04 | P | Kokoro-82M through MLX-Audio as the first local TTS candidate. | Pronunciation, dependency, rights, or speed gates fail |
+| P04 | P | Kokoro-82M through MLX-Audio as the first local TTS candidate. Replaced as the default by voice A (C20, ADR-035); its profile stays available. | Pronunciation, dependency, rights, or speed gates fail |
 | P05 | P | Manim Cairo baseline; FFmpeg composition; VideoToolbox encoding candidate. | Measured alternative improves qualified outputs |
 | P06 | P | All runtime network denied; no cloud adapter or automatic cloud fallback in v0.1. | User explicitly changes cost/privacy policy |
 | P07 | P | Human review before publish-ready approval; manual Instagram upload. | User explicitly authorizes a publishing integration |
@@ -74,7 +75,7 @@ These were proposed v0.1 defaults, subsequently adopted for the engine where imp
 | `teaching.words_target_support` | 90–110 | Legacy concept-first guidance using familiar algebra; actual duration controls readiness |
 | `teaching.words_target_algebra` | 105–120 | Guidance when algebra itself is a learning target; schema density ceiling remains135words |
 | `timing.final_reading_hold_s` | 1.5 | Quiet final answer/caption hold; counts toward the same60-second maximum |
-| `speech.speed` | 0.82 | Revised local Kokoro profile after C14; raw speed is a model parameter, not an independently measured words-per-minute guarantee |
+| `speech.speed` | 1.0 voice A; 0.82 Kokoro | Voice A has no speed control, so 1.0 is required. 0.82 is the Kokoro profile after C14; raw speed is a model parameter, not an independently measured words-per-minute guarantee |
 | `video.final` | 1080×1920, 9:16, 30 fps CFR | Product export preset; not a claim about every current platform rule |
 | `video.preview` | 540×960, 30 fps CFR | Fast layout review |
 | `video.duration_target_s` | 35–55 | One concept, including the checkpoint pause |

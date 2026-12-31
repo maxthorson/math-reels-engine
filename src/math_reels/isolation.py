@@ -83,7 +83,7 @@ class NativeIsolation:
         cache = workspace / "cache"
         cache.mkdir(exist_ok=True)
         search_path = ":".join(str(p) for p in (path_entries or []))
-        env = {"PATH": (search_path + ":" if search_path else "") + "/opt/homebrew/bin:/usr/bin:/bin", "HOME": str(workspace), "TMPDIR": str(cache), "XDG_CACHE_HOME": str(cache), "PYTHONPYCACHEPREFIX": str(cache / "pycache"), "PYTHONPATH": str(Path(__file__).parent.parent), "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1", "HF_HUB_DISABLE_TELEMETRY": "1", "TOKENIZERS_PARALLELISM": "false", "LANG": "en_US.UTF-8", "MPLCONFIGDIR": str(cache / "matplotlib")}
+        env = {"PATH": (search_path + ":" if search_path else "") + "/opt/homebrew/bin:/usr/bin:/bin", "HOME": str(workspace), "TMPDIR": str(cache), "XDG_CACHE_HOME": str(cache), "PYTHONDONTWRITEBYTECODE": "1", "PYTHONPATH": str(Path(__file__).parent.parent), "HF_HUB_OFFLINE": "1", "TRANSFORMERS_OFFLINE": "1", "HF_HUB_DISABLE_TELEMETRY": "1", "TOKENIZERS_PARALLELISM": "false", "LANG": "en_US.UTF-8", "MPLCONFIGDIR": str(cache / "matplotlib")}
         env["TZ"] = "UTC"
         if extra_env:
             allowed = {"DYLD_FALLBACK_LIBRARY_PATH", "FONTCONFIG_PATH", "FONTCONFIG_FILE", "GI_TYPELIB_PATH", "TEXMFHOME", "TEXMFVAR", "TEXMFCACHE", "openin_any", "openout_any", "shell_escape"}
