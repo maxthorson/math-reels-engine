@@ -70,6 +70,21 @@ def test_alignment_returns_exact_source_spans_and_trims_silence():
     assert rows[0]["end_s"] == pytest.approx(0.2) and rows[1]["start_s"] == pytest.approx(0.6)
 
 
+@pytest.mark.parametrize("transcript", ["by one 100th now", "by 1/100th now", "by one hundredth now"])
+def test_a_fraction_written_with_digits_can_still_be_timed(transcript):
+    rows = align("by one hundredth now", heard(transcript), 20, np.ones(2000, bool))
+    assert [r["text"] for r in rows] == ["by", "one", "hundredth", "now"]
+
+
+def test_only_an_inaudible_joined_s_is_forgiven():
+    assert differences("the others stay", heard("the other stay")) == []
+    rows = align("the others stay", heard("the other stay"), 20, np.ones(2000, bool))
+    assert [r["text"] for r in rows] == ["the", "others", "stay"]
+    assert differences("the others move", heard("the other move"))
+    assert differences("the others. So", heard("the other. So"))
+    assert differences("the other stay", heard("the others stay"))
+
+
 def test_signs_stay_with_their_numbers():
     assert source_tokens("at -3, (now)")[1:] == [("-3", 3), ("now", 8)]
     assert spoken_words("-3 and 1,000") == ["minus", "three", "and", "one", "thousand"]

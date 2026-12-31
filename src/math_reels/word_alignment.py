@@ -125,8 +125,25 @@ def source_tokens(text):
     return tokens
 
 
+def restore_joined_s(text, heard):
+    """'Others stay' is said with one long s, so a heard 'other stay' is the same sound.
+
+    Only a script pair with nothing but a space between the two s letters counts.
+    """
+    pairs = {(m[1].lower(), m[2].lower()) for m in re.finditer(r"\b([A-Za-z]+s) (?=(s[A-Za-z]*))", text)}
+    rows = []
+    for item, after in zip(heard, [*heard[1:], None], strict=True):
+        words = spoken_words(item["text"])
+        following = spoken_words(after["text"])[:1] if after else []
+        if len(words) == 1 and following and (words[0] + "s", following[0]) in pairs:
+            item = {**item, "text": words[0] + "s"}
+        rows.append(item)
+    return rows
+
+
 def differences(text, heard):
     """Return readable word differences; empty means the script was spoken exactly."""
+    heard = restore_joined_s(text, heard)
     expected = _drop_number_and(spoken_words(text), str)
     actual = _drop_number_and(spoken_words(" ".join(w["text"] for w in heard)), str)
     if "".join(expected) == "".join(actual):
@@ -168,7 +185,20 @@ def align(text, heard, duration, active):
     problems = differences(text, heard)
     if problems:
         raise ReelError("speech_word_check", "Spoken audio differs from the script: " + "; ".join(problems[:8]), 4)
+    heard = restore_joined_s(text, heard)
     heard_words = [(w, i) for i, item in enumerate(heard) for w in spoken_words(item["text"])]
+    # "one 100th" can arrive as two heard words that both spell out the "one".
+    heard_words = [
+        pair
+        for i, pair in enumerate(heard_words)
+        if not (
+            pair[0] == "one"
+            and i + 2 < len(heard_words)
+            and heard_words[i + 1][0] == "one"
+            and heard_words[i + 1][1] != pair[1]
+            and re.fullmatch(r"\W*1\d+(?:st|nd|rd|th)\W*", heard[heard_words[i + 1][1]]["text"])
+        )
+    ]
     kept = _drop_number_and(heard_words, lambda pair: pair[0])
     letters = []
     for i, item in enumerate(heard):
