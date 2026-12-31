@@ -9,6 +9,23 @@ from .io import canonical, file_hash, parse_json, read_json, write_json
 from .isolation import NativeIsolation
 
 ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_PROFILE = ROOT / "config/profiles/local14-voice-a.json"
+SPEECH_WORKERS = {"kokoro": "audio", "qwen3_tts_reference": "voice"}
+SPEECH_TAKES = 3
+
+
+def speech_worker(profile):
+    """Profiles written before the backend field existed are Kokoro profiles."""
+    backend = profile.get("speech_backend", "kokoro")
+    if backend not in SPEECH_WORKERS:
+        raise ReelError("invalid_profile", "Unknown local speech backend", 6)
+    return SPEECH_WORKERS[backend]
+
+
+def speech_alignment(profile):
+    from .word_alignment import METHOD
+
+    return METHOD if speech_worker(profile) == "voice" else "kokoro_predicted_phoneme_durations"
 
 
 def decoding_schema(schema):
@@ -57,7 +74,7 @@ def provision_profile(model_variant="8b"):
 
 
 def load_profile(path=None, verify=True):
-    profile = read_json(Path(path) if path else ROOT / "config/profiles/local14.json")
+    profile = read_json(Path(path) if path else DEFAULT_PROFILE)
     return verify_profile(profile, verify)
 
 
@@ -66,9 +83,13 @@ def verify_profile(profile, verify=True):
         raise ReelError("invalid_profile", "Only pinned offline local profiles are allowed", 6)
     if not 0.75 <= float(profile.get("speech_speed",0.82)) <= 1.1:
         raise ReelError("invalid_profile", "Speech speed outside the supported local range", 2)
+    voice = speech_worker(profile) == "voice"
+    if voice and float(profile.get("speech_speed", 0)) != 1.0:
+        raise ReelError("invalid_profile", "This voice has no speed control; speech_speed must be 1.0", 2)
     if verify:
         verify_asset_inventory(profile)
-        for runtime, names in [("text", ["mlx-lm", "mlx", "llguidance"]), ("audio", ["mlx-audio", "mlx"])]:
+        audio_names = ["mlx-audio", "mlx", *(["transformers"] if voice else [])]
+        for runtime, names in [("text", ["mlx-lm", "mlx", "llguidance"]), ("audio", audio_names)]:
             actual = runtime_versions(profile[f"{runtime}_python"], names)
             if actual != profile[f"{runtime}_runtime_versions"]:
                 raise ReelError("runtime_mismatch", f"The pinned {runtime} runtime changed; re-provision and revalidate it", 3)
@@ -82,7 +103,7 @@ def verify_profile(profile, verify=True):
 def verify_asset_inventory(profile):
     """Runtime data filenames as well as their contents must be pinned."""
     expected = {Path(os.path.abspath(a["path"])) for a in profile["assets"]}
-    runtime_suffixes = {".json", ".safetensors", ".txt", ".jinja", ".model", ".tiktoken"}
+    runtime_suffixes = {".json", ".safetensors", ".txt", ".jinja", ".model", ".tiktoken", ".wav"}
     unsafe_suffixes = {".bin", ".pt", ".pth", ".pkl", ".pickle"}
     for key in ["model_path", "audio_path"]:
         root = Path(os.path.abspath(profile[key]))
@@ -133,7 +154,9 @@ def runtime_versions(python, names):
     return json.loads(result.stdout)
 
 
-def speech_request(profile, segments, work: Path, isolation: NativeIsolation):
+def speech_request(profile, segments, work: Path, isolation: NativeIsolation, reserve=None):
+    if speech_worker(profile) == "voice":
+        return _reference_voice_request(profile, segments, work, isolation, reserve)
     work.mkdir(parents=True, exist_ok=True)
     request = {"model_path": profile["audio_path"], "segments": segments, "speed": profile.get("speech_speed",0.82)}
     write_json(work / "request.json", request)
@@ -146,3 +169,50 @@ def speech_request(profile, segments, work: Path, isolation: NativeIsolation):
     output["total_elapsed_s"] = time.monotonic() - started
     write_json(work / "response.json", output)
     return output
+
+
+def _reference_voice_request(profile, segments, work, isolation, reserve):
+    """Fixed seeds in order; a take is used only if every script word was heard."""
+    from .word_alignment import METHOD, active_frames, align
+
+    started = time.monotonic()
+    rejected = []
+    for take in range(SPEECH_TAKES):
+        if take and reserve:
+            reserve()
+        folder = work / f"take-{take + 1}"
+        folder.mkdir(parents=True, exist_ok=True)
+        seed = profile["seed"] + take
+        spoken = [
+            {
+                "segment_id": s["segment_id"],
+                "text": s["text"],
+                "output": str((folder / Path(s["output"]).name).resolve()),
+            }
+            for s in segments
+        ]
+        request = {"model_path": profile["audio_path"], "voice": profile["voice"], "segments": spoken, "seed": seed, "max_tokens": 1200}
+        write_json(folder / "request.json", request)
+        result = isolation.run([profile["audio_python"], str(ROOT / "workers/voice/synthesize.py")], folder, reads=[ROOT / "workers/voice", Path(profile["audio_path"])], timeout=180, stdin=canonical(request))
+        write_json(folder / "execution.json", result)
+        if result["returncode"]:
+            raise ReelError("local_speech_failed", result["stderr"][-2000:], 7)
+        output = parse_json(result["stdout"])
+        try:
+            for item, wanted in zip(output["segments"], spoken, strict=True):
+                if item["text"] != wanted["text"] or item["output"] != wanted["output"]:
+                    raise ReelError("local_speech_failed", "Speech worker changed its request", 7)
+                item["words"] = align(item["text"], item["heard"], item["duration_s"], active_frames(item["output"]))
+                item["chunks"] = [{"char_start": 0, "char_end": len(item["text"]), "sample_start": 0, "sample_count": item["sample_count"]}]
+                item["alignment"] = METHOD
+        except ReelError as exc:
+            if exc.code not in {"speech_word_check", "speech_alignment_invalid"}:
+                raise
+            rejected.append({"take": take + 1, "seed": seed, "code": exc.code, "reason": str(exc)})
+            write_json(folder / "rejected.json", rejected[-1])
+            continue
+        output.update(total_elapsed_s=time.monotonic() - started, take=take + 1, rejected_takes=rejected, word_check="passed", speed=1.0)
+        write_json(work / "response.json", output)
+        return output
+    write_json(work / "rejected.json", rejected)
+    raise ReelError("speech_word_check", f"No take spoke the exact script in {SPEECH_TAKES} tries. Last: {rejected[-1]['reason']}", 4)
