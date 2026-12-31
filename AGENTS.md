@@ -22,6 +22,7 @@ User instructions take precedence within the applicable execution rules. C = con
 - Record exact model/runtime/voice/template/config/asset provenance and actual backend identity. Fixture/fake results are not hardware or AI evidence.
 - Human review binds exact export hashes. Do not auto-approve, upload, manage accounts or send messages. Publishing needs explicit user authorization in the active task.
 - No app/backend/authentication/branding expansion to prepare for a hypothetical future app. Preserve portable metadata instead.
+- The user asked (2026-12-30) for a few example videos in the public GitHub repository, updated as output improves. When a clearly better checked export of an example topic exists, refresh `examples/` as described in [examples/README.md](examples/README.md). This covers example files only, not social posting or human approval. The repository is public: keep secrets and private data out of commits.
 
 ## Implementation conventions
 

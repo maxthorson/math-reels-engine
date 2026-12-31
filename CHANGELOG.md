@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — public repository and example videos, 2026-12-30
+
+- Add three automated-check-passing draft videos under `examples/` with refresh instructions. Final human approval remains pending; engine behavior is unchanged.
+
 ## Unreleased — fourth-power writer guidance, 2026-12-12
 
 - Give each power-story cell only the fact it must speak, rebalance two word shares, name what remains in the limit cue, and vary the third/fourth highlight lines. Checks, word cap, budgets and schemas are unchanged.

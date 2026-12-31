@@ -18,6 +18,10 @@ A successful command produces an MP4, clean master, cover, audio, captions, tran
 
 The project began as a comprehensive planning package. The original versioned 0.1.0 ZIP remains a historical documentation snapshot. User authorization subsequently expanded work to the engine-only prompt-to-video finish line. Historical “proposed” sections describe the specification and future gates; they do not override current measured implementation evidence.
 
+## Example videos
+
+See [examples/](examples/README.md) for a few current draft videos made by the engine.
+
 ## Package map
 
 | File | Purpose |

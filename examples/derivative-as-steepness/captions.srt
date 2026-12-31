@@ -1,0 +1,64 @@
+1
+00:00:00,433 --> 00:00:02,967
+How steep is this hill right where
+we stand?
+
+2
+00:00:02,967 --> 00:00:06,233
+We're standing at position 3, with
+a height of 9.
+
+3
+00:00:06,233 --> 00:00:08,033
+Pick another spot on the hill.
+
+4
+00:00:08,033 --> 00:00:10,167
+It's 1 unit across from us.
+
+5
+00:00:10,167 --> 00:00:12,700
+It's 7 units higher than our spot.
+
+6
+00:00:12,700 --> 00:00:17,133
+Dividing 7 by 1 gives a steepness
+of 7 over this stretch.
+
+7
+00:00:17,133 --> 00:00:21,267
+As the second spot moves closer,
+the gap stays above zero,
+
+8
+00:00:21,267 --> 00:00:23,500
+focusing on our first spot.
+
+9
+00:00:23,500 --> 00:00:27,433
+The steepness settles at 6,
+meaning tiny height changes are
+
+10
+00:00:27,433 --> 00:00:30,733
+about six times the across
+movement.
+
+11
+00:00:30,733 --> 00:00:34,933
+This exact steepness at one spot
+is called the derivative.
+
+12
+00:00:34,933 --> 00:00:39,633
+What's the steepness at position
+4?
+
+13
+00:00:39,633 --> 00:00:44,233
+Using the same method, the
+steepness at position 4 is 8.
+
+14
+00:00:44,233 --> 00:00:48,600
+That's the derivative at position 4.

@@ -1,0 +1,93 @@
+1
+00:00:00,433 --> 00:00:03,067
+Where does the extra factor of 4
+come from?
+
+2
+00:00:03,067 --> 00:00:06,000
+The position is multiplied four
+times.
+
+3
+00:00:06,000 --> 00:00:08,867
+Each copy gains the same tiny
+step.
+
+4
+00:00:08,867 --> 00:00:11,933
+Choose the step from one factor,
+and the others stay as the
+
+5
+00:00:11,933 --> 00:00:13,633
+original position.
+
+6
+00:00:13,633 --> 00:00:15,833
+The next copy contributes too.
+
+7
+00:00:15,833 --> 00:00:17,300
+So does the third.
+
+8
+00:00:17,300 --> 00:00:18,933
+So does the fourth.
+
+9
+00:00:18,933 --> 00:00:23,200
+Each of the four choices gives
+the position cubed times the step.
+
+10
+00:00:23,200 --> 00:00:26,800
+The height change includes these
+four contributions and extra
+
+11
+00:00:26,800 --> 00:00:27,833
+terms.
+
+12
+00:00:27,833 --> 00:00:33,167
+The step must not be zero. Divide
+height change by that step.
+
+13
+00:00:33,167 --> 00:00:36,400
+Those extra terms still have a
+step factor.
+
+14
+00:00:36,400 --> 00:00:40,700
+As the step shrinks, those terms
+vanish, leaving 4 times the
+
+15
+00:00:40,700 --> 00:00:42,433
+position cubed.
+
+16
+00:00:42,433 --> 00:00:45,067
+That local rate is the derivative.
+
+17
+00:00:45,067 --> 00:00:46,400
+At position 2,
+
+18
+00:00:46,400 --> 00:00:48,733
+the derivative is 32.
+
+19
+00:00:48,733 --> 00:00:53,367
+What's the derivative at position
+3?
+
+20
+00:00:53,367 --> 00:00:54,667
+At position 3,
+
+21
+00:00:54,667 --> 00:00:58,733
+the derivative is 108.

@@ -1,0 +1,64 @@
+1
+00:00:00,433 --> 00:00:03,133
+How much does the height
+change per one across over this
+
+2
+00:00:03,133 --> 00:00:04,367
+whole stretch?
+
+3
+00:00:04,367 --> 00:00:08,833
+From across position 1 to 3,
+height rises from 1 to 9.
+
+4
+00:00:08,833 --> 00:00:12,333
+The across distance is 2 units
+from start to end.
+
+5
+00:00:12,333 --> 00:00:15,533
+The height difference is 8 units
+from start to end.
+
+6
+00:00:15,533 --> 00:00:19,567
+Divide height change by across
+distance to find the average per
+
+7
+00:00:19,567 --> 00:00:21,000
+one across.
+
+8
+00:00:21,000 --> 00:00:25,367
+The secant slope is 4, meaning
+up 4 for each one across over
+
+9
+00:00:25,367 --> 00:00:26,667
+this stretch.
+
+10
+00:00:26,667 --> 00:00:33,300
+What is the secant slope between
+across positions 2 and 4?
+
+11
+00:00:33,300 --> 00:00:37,833
+From height 4 to 16, the height
+difference is 12 over 2 across
+
+12
+00:00:37,833 --> 00:00:39,033
+units.
+
+13
+00:00:39,033 --> 00:00:43,533
+The secant slope is 6, meaning
+up 6 for each one across over
+
+14
+00:00:43,533 --> 00:00:46,300
+this stretch.
