@@ -12,9 +12,13 @@ Open a terminal in this repository and run:
 ./run.sh generate --prompt "Explain derivatives as the slope of x squared, with a numerical example and one new tiny practice question."
 ```
 
-The default is the pinned local Qwen3-14B 4-bit profile plus Kokoro `af_heart`. Profile selection is provisional; it is not a claim that 14B is the fastest/best model on M5. The old 8B profile remains available with `--profile config/profiles/local.json`. No hosted model, ChatGPT call or paid API is used by generation. Codex is used to develop the engine, not invoked by the engine for each video.
+The default is the pinned local Qwen3-14B 4-bit profile plus voice A (`config/profiles/local14-voice-a.json`). The former Kokoro `af_heart` voice remains available with `--profile config/profiles/local14.json`. Profile selection is provisional; it is not a claim that 14B is the fastest/best model on M5. The old 8B profile remains available with `--profile config/profiles/local.json`. No hosted model, ChatGPT call or paid API is used by generation. Codex is used to develop the engine, not invoked by the engine for each video.
 
 On this configured Mac the required environments, model files, TeX and native media tools are already provisioned. The engine verifies pinned model files and worker versions before starting. Missing or changed assets fail locally. Provisioning is separate and online; generation never installs or downloads missing assets.
+
+Voice A lives in `models/voice-a/1`: the Qwen3-TTS model, the Whisper listening model, and a 25.5-second computer-made reference recording with its transcript. To rebuild it on this Mac, run `uv sync --frozen` in `workers/voice` with Homebrew Python 3.12 (a uv-managed Python cannot start inside the isolation boundary), then `PYTHONPATH=src .venv/bin/python scripts/provision_voice.py --reference <approved reference WAV>`. The reference is not in the public repository, so keep a backup: a different recording fails its pinned hash.
+
+After speaking, a second local model listens to the recording. If any word is missing, extra, repeated or changed, that take is kept under `take-N` with the reason and the next fixed seed is tried, three takes at most. Each take counts as one model call. The check covers words only; tone and pronunciation still need a person to listen.
 
 The command prints a job ID immediately after setup and the current stage as it works. Successful output is under `state/JOB_ID/output/`. Start with `review.html` or `instagram.mp4`.
 

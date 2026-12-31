@@ -91,7 +91,9 @@ The actual target host reports Apple M5 Pro, 48GiB unified memory and 18 CPU cor
 
 The provisional default is `mlx-community/Qwen3-14B-4bit`, revision `a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4`, MLX-LM 0.31.3, MLX 0.31.2 and llguidance 1.9.1. The preserved 8B profile had repeated development failures; no frozen A/B selection protocol has been completed. The actual model/voice asset hashes and runtime/toolchain details are captured in each completed bundle's provenance.
 
-Audio uses `mlx-community/Kokoro-82M-bf16`, revision `a71e4d38b236d968966a2002c4c895dbd12b1c3c`, preset `af_heart`, MLX-Audio 0.6.3 and MLX 0.32.4. Only safetensors weights are used. English phonemizer and language assets are local. Manim uses CPU Cairo; only the MLX workers are claimed to use Metal. Software H.264 is the working baseline; VideoToolbox quality/speed comparison remains unmeasured.
+Default audio (ADR-035) uses `mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16`, revision `a6eb4f68e4b056f1215157bb696209bc82a6db48`, and `mlx-community/whisper-large-v3-turbo`, revision `a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb`, with tokenizer files from `openai/whisper-large-v3`, revision `06f233fe06e710322aca913c1bc4249a0d71fce1`. They run in `workers/voice` with MLX-Audio 0.6.13 and MLX 0.33.0, separate from the older Kokoro worker. One isolated run of a 130-word script took 42 s (36 s speaking, 6 s listening) for 45 s of audio, with 14.8 GB peak MLX memory.
+
+The Kokoro profile uses `mlx-community/Kokoro-82M-bf16`, revision `a71e4d38b236d968966a2002c4c895dbd12b1c3c`, preset `af_heart`, MLX-Audio 0.6.3 and MLX 0.32.4. Only safetensors weights are used. English phonemizer and language assets are local. Manim uses CPU Cairo; only the MLX workers are claimed to use Metal. Software H.264 is the working baseline; VideoToolbox quality/speed comparison remains unmeasured.
 
 See IMPLEMENTATION_EVIDENCE.md for complete-run timing, failures and qualification limits. These observations do not satisfy the frozen M3 benchmark or demonstrate an optimal model.
 

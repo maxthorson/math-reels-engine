@@ -10,7 +10,7 @@ Start with [ENGINE_GUIDE.md](ENGINE_GUIDE.md) for generation, review, export, re
 ./run.sh generate --prompt "Explain derivatives as the slope of x squared, with a numerical example and one new tiny practice question."
 ```
 
-Default: pinned Qwen3-14B 4-bit / MLX-LM, Kokoro / MLX-Audio, trusted Manim Cairo templates and FFmpeg. Generation workers are network-denied, no paid generation API is used, and missing assets fail locally. Setup/downloads and manual publishing remain separate operations.
+Default: pinned Qwen3-14B 4-bit / MLX-LM, Qwen3-TTS “voice A” / MLX-Audio with a local Whisper word check, trusted Manim Cairo templates and FFmpeg. Generation workers are network-denied, no paid generation API is used, and missing assets fail locally. Setup/downloads and manual publishing remain separate operations.
 
 AI authors the math plan, script, storyboard, narration and social caption. Trusted code validates exact supported mathematics and compiles the visuals. Initial support covers exact rational/polynomial concepts and supported polynomial calculus; broad curriculum is not implemented. Unsupported subjects are reported explicitly.
 
